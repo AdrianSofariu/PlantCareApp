@@ -1,0 +1,46 @@
+# --------------------
+# Gradle
+# --------------------
+.gradle/
+build/
+*/build/
+
+# --------------------
+# Local configuration
+# --------------------
+local.properties
+.idea/
+*.iml
+*.hprof
+*.log
+
+# --------------------
+# Android specific
+# --------------------
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+
+# --------------------
+# Kotlin / Java
+# --------------------
+*.class
+*.jar
+*.war
+*.ear
+*.kotlin_module
+
+# --------------------
+# Jetpack Compose / generated
+# --------------------
+.navigation/
+*.hilt*
+
+# --------------------
+# Misc
+# --------------------
+.DS_Store
+*.swp

@@ -1,0 +1,36 @@
+/build
+
+# Gradle files
+.gradle/
+build/
+*/build/
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+
+# APKs and AABs
+*.apk
+*.aab
+
+# Kotlin/Java
+*.class
+*.jar
+
+# Logs
+*.log
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IntelliJ specific
+*.iws
+*.ipr
+out/
+
+# Misc
+.DS_Store
+*.swp
